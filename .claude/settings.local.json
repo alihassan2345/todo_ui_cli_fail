@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p .specify/memory history/prompts/constitution)",
+      "Bash(touch D:governer_house_all_quater_workHackathon-2Phase-IITodo-app-ui.specifymemoryconstitution.md)",
+      "Bash(git rev-parse:*)",
+      "Bash(npx --yes create-next-app@latest:*)",
+      "Skill(sp.git.commit_pr)"
+    ]
+  }
+}
